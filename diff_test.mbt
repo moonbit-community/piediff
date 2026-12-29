@@ -219,7 +219,8 @@ test "replacement insert uses post-delete old cursor" {
 }
 
 ///|
-test "panic group with negative radius" {
+#panic
+test "group with negative radius" {
   let old = ["fn main() {", "}"][:]
   let new = old
   ignore(@piediff.Diff(old~, new~).group(radius=-1))
