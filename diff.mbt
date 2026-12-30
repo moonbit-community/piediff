@@ -502,7 +502,7 @@ fn[T : Eq + Hash] iter_matches(
     }
   }
 
-  Iter2::new(go)
+  Iter2(Iter(go))
 }
 
 ///|
